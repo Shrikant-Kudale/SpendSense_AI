@@ -1,0 +1,29 @@
+{
+  "name": "spendsense-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered personal expense tracker: splits, people ledger, autopay calendar, ML forecasting, AI statements.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx scripts/selftest.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.9.6",
+    "jspdf": "^2.5.2",
+    "jspdf-autotable": "^3.8.4",
+    "mongodb": "^6.9.0",
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "^2.13.0"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
